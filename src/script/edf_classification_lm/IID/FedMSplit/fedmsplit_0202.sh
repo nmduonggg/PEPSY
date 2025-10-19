@@ -1,0 +1,21 @@
+python main.py \
+    --task edf_classification_lm_cnum32_dist0_skew0_seed0_full_modal_local_missing \
+    --model fedmsplit \
+    --algorithm multimodal.edf_classification_lm.baselines.fedmsplit \
+    --sample uniform \
+    --aggregate other \
+    --num_rounds 500 \
+    --proportion 0.33 \
+    --num_epochs 3 \
+    --learning_rate 0.1 \
+    --lr_scheduler 0 \
+    --learning_rate_decay 1.0 \
+    --batch_size 128 \
+    --test_batch_size 128 \
+    --gpu 1 \
+    --seed 123456 \
+    --fedmsplit_prox_lambda 0.01 \
+    --ps 0.2 \
+    --pm 0.2 \
+    --graph_quantile 0.0 \
+    --wandb 

@@ -1,0 +1,31 @@
+python generate_fedtask.py \
+    --benchmark ptbxl_classification_lm \
+    --dist 1 \
+    --skew 0.5 \
+    --num_clients 32 \
+    --seed 0 \
+
+python3 main.py \
+    --task ptbxl_classification_lm_cnum32_dist1_skew0.5_seed0_full_modal_local_missing \
+    --model pepsy \
+    --algorithm multimodal.ptbxl_classification_lm.pepsy.probabilistic_prompt_1enc_12enc_emb \
+    --sample uniform \
+    --aggregate other \
+    --num_rounds 1000 \
+    --proportion 0.33 \
+    --num_epochs 3 \
+    --learning_rate 0.005 \
+    --lr_scheduler 0 \
+    --learning_rate_decay 1.0 \
+    --batch_size 32 \
+    --test_batch_size 32 \
+    --gpu 0 \
+    --seed 1234 \
+    --fedmsplit_prox_lambda 0.01 \
+    --ps 0.8\
+    --pm 0.8\
+    --num_outer_loops 5 \
+    --num_fedavg_rounds 0 \
+    --graph_quantile 0.0 \
+    --contrastive_weight 0.2\
+    --wandb
