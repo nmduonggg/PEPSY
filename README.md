@@ -14,6 +14,17 @@ This repository is PyTorch implementation for **PEPSY**, a novel federated multi
 
 * **Theoretical Analysis.** PEPSY is supported by a theoretical analysis with an explicit performance bound that matches our empirical observations.
 
+## To-do
+
+We will update the repository if necessary. Overall, all the models and training strategies are available.
+
++ [&check;] PEPSY and baselines
+
++ [&check;] Dataloader, client and servers
++ [&check;] Training scripts
++ [&cross;] Data preprocessing
++ [&cross;] Data samples
+
 ## Project Structure
 
 ```
