@@ -115,13 +115,19 @@ Empirical results on multiple federated multimodal benchmarks with diverse data-
 ## Bibtex
 
 If you use our paper and source code or found them helpful, please considering citing:
-
 ```
 @inproceedings{nguyen2025pepsy,
   title = {Learning Reconfigurable Representations for Multimodal Federated Learning with Missing Data},
   author = {Duong M. Nguyen and Trong Nghia Hoang and Thanh Trung Huynh and Quoc Viet Hung Nguyen and Phi Le Nguyen},
   booktitle = {The Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS)},
   year = {2025},
+}
+
+@inproceedings{nguyen2025fedmac,
+  title={FedMAC: Tackling Partial-Modality Missing in Federated Learning with Cross-Modal Aggregation and Contrastive Regularization}, 
+  author={Nguyen, Manh Duong and Nguyen, Trung Thanh and Pham, Huy Hieu and Hoang, Trong Nghia and Nguyen, Phi Le and Huynh, Thanh Trung},
+  booktitle={2024 22nd International Symposium on Network Computing and Applications (NCA)}, 
+  year={2024}
 }
 ```
 
